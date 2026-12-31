@@ -1,0 +1,492 @@
+
+/* Basic Reset & Page Defaults */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #000000;
+    color: #ffffff;
+}
+
+/* ==================== */
+/* 1. Top Navbar        */
+/* ==================== */
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: #000000;
+    padding: 10px 20px;
+    height: 64px;
+}
+
+.nav-left {
+    display: flex;
+    align-items: center;
+}
+
+.logo-link {
+    display: flex;
+    align-items: center;
+    text-decoration: none;
+    color: #ffffff;
+    cursor: pointer;
+}
+
+.logo-img {
+    width: 34px;
+    height: 34px;
+    margin-right: 10px;
+}
+
+.logo-text {
+    font-size: 20px;
+    font-weight: bold;
+}
+
+/* Center Home Button + Search Input */
+.nav-center {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.home-btn {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 44px;
+    height: 44px;
+    background-color: #1f1f1f;
+    color: #ffffff;
+    text-decoration: none;
+    font-size: 22px;
+    border-radius: 50%;
+    cursor: pointer;
+}
+
+.home-btn:hover {
+    background-color: #2a2a2a;
+}
+
+.search-box {
+    display: flex;
+    align-items: center;
+    background-color: #1f1f1f;
+    padding: 8px 16px;
+    border-radius: 25px;
+    width: 360px;
+    border: 1px solid #2a2a2a;
+}
+
+.search-box:hover {
+    background-color: #2a2a2a;
+}
+
+.search-icon {
+    color: #b3b3b3;
+    font-size: 16px;
+    margin-right: 10px;
+    cursor: pointer;
+}
+
+.search-input {
+    background-color: transparent;
+    border: none;
+    outline: none;
+    color: #ffffff;
+    font-size: 14px;
+    width: 100%;
+    cursor: text;
+}
+
+.search-input::placeholder {
+    color: #b3b3b3;
+}
+
+/* Right Navigation Links & Buttons */
+.nav-right {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+}
+
+.nav-links {
+    display: flex;
+    list-style: none;
+    gap: 16px;
+}
+
+.nav-links a {
+    color: #b3b3b3;
+    text-decoration: none;
+    font-size: 15px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.nav-links a:hover {
+    color: #ffffff;
+}
+
+.nav-divider {
+    color: #ffffff;
+    font-size: 18px;
+}
+
+.nav-actions {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+}
+
+.signup-link {
+    color: #b3b3b3;
+    text-decoration: none;
+    font-size: 15px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.signup-link:hover {
+    color: #ffffff;
+}
+
+.login-btn {
+    background-color: #ffffff;
+    color: #000000;
+    border: none;
+    padding: 10px 24px;
+    border-radius: 25px;
+    font-size: 15px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.login-btn:hover {
+    background-color: #f0f0f0;
+}
+
+/* Mobile Hamburger Menu (Checkbox Hack) */
+.menu-checkbox {
+    display: none;
+}
+
+.hamburger-btn {
+    display: none;
+    font-size: 26px;
+    color: #ffffff;
+    cursor: pointer;
+}
+
+/* ==================== */
+/* 2. Main Layout       */
+/* ==================== */
+.main-container {
+    display: flex;
+    gap: 8px;
+    padding: 0 8px 8px 8px;
+    height: calc(100vh - 64px);
+}
+
+/* Left Sidebar */
+.sidebar {
+    width: 280px;
+    background-color: #121212;
+    border-radius: 8px;
+    padding: 16px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    overflow-y: auto;
+}
+
+.library-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 16px;
+}
+
+.library-header h2 {
+    font-size: 16px;
+    color: #b3b3b3;
+}
+
+.add-btn {
+    background-color: transparent;
+    color: #b3b3b3;
+    border: none;
+    font-size: 24px;
+    cursor: pointer;
+    padding: 2px 8px;
+    border-radius: 50%;
+}
+
+.add-btn:hover {
+    background-color: #242424;
+    color: #ffffff;
+}
+
+.sidebar-card {
+    background-color: #242424;
+    padding: 16px;
+    border-radius: 8px;
+    margin-bottom: 16px;
+}
+
+.sidebar-card h3 {
+    font-size: 15px;
+    margin-bottom: 6px;
+}
+
+.sidebar-card p {
+    font-size: 13px;
+    color: #b3b3b3;
+    margin-bottom: 14px;
+}
+
+.pill-btn {
+    background-color: #ffffff;
+    color: #000000;
+    border: none;
+    padding: 8px 16px;
+    border-radius: 20px;
+    font-size: 13px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.pill-btn:hover {
+    background-color: #e6e6e6;
+}
+
+.sidebar-footer {
+    margin-top: auto;
+    padding-top: 16px;
+}
+
+.legal-links {
+    list-style: none;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin-bottom: 18px;
+}
+
+.legal-links a {
+    color: #b3b3b3;
+    text-decoration: none;
+    font-size: 11px;
+    cursor: pointer;
+}
+
+.legal-links a:hover {
+    text-decoration: underline;
+    color: #ffffff;
+}
+
+.lang-btn {
+    background-color: transparent;
+    color: #ffffff;
+    border: 1px solid #727272;
+    padding: 6px 14px;
+    border-radius: 20px;
+    font-size: 13px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.lang-btn:hover {
+    border-color: #ffffff;
+}
+
+/* ==================== */
+/* 3. Main Content      */
+/* ==================== */
+.main-content {
+    flex: 1;
+    background-color: #121212;
+    border-radius: 8px;
+    padding: 20px 24px;
+    overflow-y: auto;
+}
+
+/* Filter Pills */
+.filter-bar {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 24px;
+}
+
+.filter-pill {
+    background-color: #2a2a2a;
+    color: #ffffff;
+    border: none;
+    padding: 8px 16px;
+    border-radius: 20px;
+    font-size: 14px;
+    cursor: pointer;
+}
+
+.filter-pill:hover {
+    background-color: #3a3a3a;
+}
+
+.filter-pill.active {
+    background-color: #ffffff;
+    color: #000000;
+    font-weight: bold;
+}
+
+/* Sections & CSS Grid */
+.music-section {
+    margin-bottom: 34px;
+}
+
+.section-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 16px;
+}
+
+.section-header h2 {
+    font-size: 22px;
+    font-weight: bold;
+}
+
+.show-all {
+    color: #b3b3b3;
+    text-decoration: none;
+    font-size: 14px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.show-all:hover {
+    text-decoration: underline;
+    color: #ffffff;
+}
+
+/* 5-Column Grid on Desktop */
+.card-grid {
+    display: grid;
+    grid-template-columns: repeat(5, 1fr);
+    gap: 18px;
+}
+
+.music-card {
+    display: block;
+    text-decoration: none;
+    color: #ffffff;
+    background-color: #181818;
+    padding: 14px;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+.music-card:hover {
+    background-color: #282828;
+}
+
+.cover-box {
+    margin-bottom: 12px;
+}
+
+.cover-box img {
+    width: 100%;
+    height: 175px;
+    object-fit: cover;
+    border-radius: 6px;
+    display: block;
+}
+
+.cover-box .artist-img {
+    border-radius: 50%;
+}
+
+.music-card h3 {
+    font-size: 15px;
+    margin-bottom: 6px;
+    color: #ffffff;
+}
+
+.music-card p {
+    font-size: 13px;
+    color: #b3b3b3;
+}
+
+/* ==================== */
+/* 4. Media Queries     */
+/* ==================== */
+
+/* Tablet View (<= 1024px) */
+@media (max-width: 1024px) {
+    .search-box {
+        width: 240px;
+    }
+
+    .card-grid {
+        grid-template-columns: repeat(3, 1fr);
+    }
+}
+
+/* Small Tablet / Large Mobile (<= 768px) */
+@media (max-width: 768px) {
+    .hamburger-btn {
+        display: block;
+    }
+
+    .nav-right {
+        display: none;
+        position: absolute;
+        top: 64px;
+        left: 0;
+        width: 100%;
+        background-color: #121212;
+        flex-direction: column;
+        padding: 20px;
+        z-index: 10;
+    }
+
+    .menu-checkbox:checked ~ .nav-right {
+        display: flex;
+    }
+
+    .nav-links {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .nav-divider {
+        display: none;
+    }
+
+    .sidebar {
+        display: none;
+    }
+
+    .card-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+/* Mobile View (<= 600px) */
+@media (max-width: 600px) {
+    .logo-text {
+        display: none;
+    }
+
+    .search-box {
+        width: 180px;
+    }
+
+    .card-grid {
+        grid-template-columns: 1fr;
+    }
+}
